@@ -1,0 +1,6 @@
+{
+  "name": "aquivons",
+  "description": "AI-powered automated tax filing and financial compliance software for modern businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
